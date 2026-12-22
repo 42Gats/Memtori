@@ -798,7 +798,7 @@ Les événements immédiats du combat sont annulés.
 
 Seuls les joueurs conservent les souvenirs de cette première ligne temporelle.
 
-Zephyrus meurt quelques instants plus tard.
+Zephyrus est ensuite très affaiblit et ne peut meme plus lancer un seul sort. A l'hopital, il remettra le noyau abyssal aux joueurs. Ayant déversé une grande quantité d'energie, le noyau est actuellement dormant mais risque de se reveiller dans environ 1 mois. D'ici là, les joueurs doivent trouver les autres parties du sceptre qui permettrait en théorie de canalyser le pouvoir destructeur du noyau
 
 Il aura finalement réussi à réparer, autant que possible, les conséquences des actes de son ancien élève.
 

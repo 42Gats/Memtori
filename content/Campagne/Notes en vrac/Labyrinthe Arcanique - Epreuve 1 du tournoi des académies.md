@@ -1,4 +1,3 @@
-
 ## Fonctionnement général
 
 - **6 équipes** participent :

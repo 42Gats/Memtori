@@ -110,7 +110,7 @@ Le porteur peut communiquer mentalement avec toute créature possédant une Inte
 
 _1 fois par repos court._
 
-Pendant 1 minute, les ennemis situés dans un rayon de 9 mètres doivent réussir un jet de Sagesse au début de chacun de leurs tours.
+Pendant 1 minute, les ennemis situés dans un rayon de 30 feet doivent réussir un jet de Sagesse au début de chacun de leurs tours.
 
 En cas d'échec :
 
@@ -163,7 +163,7 @@ Selon les circonstances, il peut tenter de les ouvrir... ou de les refermer.
 ### Effets passifs
 
 - +2 Sagesse
-- Vision véritable (18 mètres)
+- True Sight (60 feet)
 - Immunité :
     - aveuglé ;
     - charmé ;
@@ -199,7 +199,6 @@ Le porteur ne peut toutefois maintenir **qu'un seul pouvoir majeur actif à la f
 
 - Les bonus de caractéristiques peuvent porter une caractéristique jusqu'à **24**.
 - Immunité totale à toute altération de mémoire, naturelle ou magique.
-- Le porteur ressent instinctivement les perturbations planaires dans un rayon de plusieurs kilomètres.
 
 ## Maîtrise Planaire
 
