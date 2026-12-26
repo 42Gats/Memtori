@@ -64,9 +64,9 @@ L'arrivée de Percy, trempé et ramené par la marée, peut clore la scène — 
 
 ---
 
-## Scène 3 (optionnelle) — L'attaque dans les rues
+## Scène 3 — L'attaque dans les rues
 
-*Si la session a le temps, et pour raccorder avec le chapitre 4 écrit : pendant que Naelys parlait aux joueurs au lieu de surveiller ses visions, une attaque est passée inaperçue.*
+*Pour raccorder avec le chapitre 4 écrit : pendant que Naelys parlait aux joueurs au lieu de surveiller ses visions, une attaque est passée inaperçue. Cette scène n'est plus optionnelle si l'aboleth doit s'en servir comme « preuve » dans son discours d'inversion : les joueurs doivent l'avoir vécue pour que sa réinterprétation fonctionne. Elle peut rester courte.*
 
 Une alarme retentit dans la cité. Des créatures marines (requins, murènes géantes, crabes géants) ont franchi la fissure et attaquent un quartier extérieur. Les gardes arrivent, mais des civils sont en danger immédiat, et les joueurs n'ont toujours pas récupéré leurs armes.
 
@@ -75,7 +75,13 @@ Une alarme retentit dans la cité. Des créatures marines (requins, murènes gé
 
 Naelys comprend que l'attaque est passée parce qu'elle n'a pas surveillé l'Œil. Sa culpabilité nourrit la scène suivante : son désir de liberté a un prix, et ce sont les siens qui le paient.
 
-> Si la session est courte, sauter cette scène et passer directement à l'audience : le plan du roi fonctionne sans, mais l'armée aura moins de raisons visibles de faire confiance aux joueurs.
+### Détails ambigus à semer (pour le discours de l'aboleth)
+
+Deux ou trois détails que Zha'korrath pourra réinterpréter plus tard, sans les souligner sur le moment :
+
+- Une créature fixe les joueurs sans attaquer, comme si elle essayait de communiquer, puis « disjoncte » et attaque quand un garde la frappe.
+- Les créatures arrivent juste après que Naelys a quitté les joueurs, et évitent le palais.
+- Pendant l'offensive à venir, ne montrer la bataille contre le Kraken que de loin, dans l'eau trouble : un tentacule passe au-dessus de l'armée pour atteindre les joueurs. L'armée s'interpose vraiment, mais de loin, on pourrait croire qu'elle laisse passer.
 
 ---
 
@@ -103,6 +109,18 @@ Aelthar est direct :
 - Pendant ce temps, les joueurs infiltreront le repaire de l'aboleth, qui ne sera protégé que par quelques créatures marines.
 - L'armée ne peut pas vaincre le Kraken. Elle peut le retenir — le temps qu'il faudra, quel qu'en soit le prix.
 - En échange, Aelthar s'engage à aider les joueurs à récupérer l'Œil des Profondeurs, à condition qu'ils trouvent un moyen de préserver la vie de sa fille. (Il ne connaît pas encore le rituel de séparation, ou ne le mentionne pas.)
+
+### L'avertissement
+
+Avant de conclure, Aelthar baisse la voix et s'adresse directement aux joueurs. Ce n'est pas un ordre, c'est l'avertissement d'un homme qui connaît son ennemi depuis deux siècles — et c'est précisément ce qui le rendra suspect quand l'aboleth le retournera contre lui.
+
+> « Une dernière chose, et écoutez-la bien. Zha'korrath ne vous attaquera pas d'abord avec des tentacules. Il vous attaquera avec des mots.
+>
+> C'est une créature ancienne, télépathe, qui se souvient de tout ce que ses ancêtres ont vu. Il sait ce que les gens veulent entendre. Il mêlera des vérités à ses mensonges jusqu'à ce que vous ne sachiez plus les démêler, il vous offrira exactement ce que vous désirez, et il vous fera douter de tout ce que vous croyez savoir — de nous, de moi, de Naelys, et même les uns des autres.
+>
+> Je ne vous demande pas de me croire sur parole. Je vous demande de regarder ce qu'il vous demandera. Un être qui veut la paix ne réclame pas des artefacts. Et souvenez-vous : pendant que vous l'écouterez, mon armée, elle, sera en train de se battre. »
+
+> **Note MJ :** ne pas faire dire au roi ce que l'aboleth racontera précisément (« il prétendra que c'est nous les méchants »). Un avertissement général protège les joueurs sans les vacciner ; un avertissement trop précis donnerait l'impression que le roi a préparé sa défense contre une accusation qu'il savait venir. L'aboleth, lui, commencera par retourner l'avertissement : « Le roi vous a prévenus que je mentirais, n'est-ce pas ? Demandez-vous pourquoi il avait si peur que vous m'écoutiez. »
 
 ### La devise
 
